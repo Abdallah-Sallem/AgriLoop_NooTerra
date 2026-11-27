@@ -1,99 +1,132 @@
-# AgriLoop — From trees, back to trees
+# AgriLoop
 
-NooTerra · IEEE ENIS Student Branch · Three-minute interactive demonstration.
+**From the sea to the soil.**
+An autonomous, browser-based educational demonstration by **NooTerra · IEEE ENIS Student Branch**.
 
-## Open and present
+AgriLoop illustrates a circular value chain that begins with municipal leaves and marine residues, moves through separate laboratory routes, and returns intended agricultural products to orchard trees.
 
-Open `dist/index.html` in a recent browser. In the downloadable archive, open `AgriLoop/index.html` directly. The simulation needs no server, installation or external dependencies. External research links require an internet connection.
+## Run the demonstration
 
-The interface, scene labels, instructions, accessibility labels, notifications and exported record descriptions are in English. The original source PDF is included unchanged.
+Open [`index.html`](./index.html) directly in a modern browser. No server, installation, build step, framework, or external runtime dependency is required.
 
-Choose the marine material and tracked mass, enable **Presentation mode**, then select **Play the demo · 3 min**. Active playback at 1× takes 180 seconds. Pausing, opening another site tab or moving the page into the background stops the demonstration clock. Use the timeline, chapter buttons or fifteen sequence buttons to explore. Escape exits Presentation mode.
+The page is a self-contained HTML file containing its CSS, inline SVG scenes, and JavaScript. External research links in **The project** tab require an internet connection; the simulation itself works offline.
 
-The Laboratory tab opens an operation directly. **Animate the products** starts the formulation/packaging sequence and then the three-product showcase. Permanent product cards also appear beneath the player.
+## Main tabs
 
-## The laboratory distinction
+- **The value chain** — Play, pause, restart, seek, or step through the 3-minute demonstration.
+- **The laboratory** — Inspect the separate leaf-processing and marine-residue routes and animate individual operations.
+- **Traceability** — Follow the fictional FE leaf stream and selected marine batch, inspect the event log, and export a JSON batch record.
+- **The project** — Read the concept, proposed partners, source-document link, scientific context, and project extensions.
 
-The laboratory scene keeps both streams visible:
+## Demonstration controls
 
-| Stream | Visible identification | Route |
-|---|---|---|
-| Municipal leaves | Green FE bin and green leaf-processing lane | Selected leaves, extraction, filtration, candidate cleaning liquid |
-| Marine residues | Ochre CR, coral CV or violet PS bins and a matching marine-processing lane | Received marine bin, initial cleaning, cleaned-batch bin, conveyor and grinder |
+- Select one marine material:
+  - **CR** — Crabs
+  - **CV** — Shrimp
+  - **PS** — Fish
+- Track a fictional marine mass from **20 kg to 200 kg**.
+- Play the complete film at **1×** or change the playback speed to **2×**.
+- Use the five chapter buttons or the fifteen sequence buttons to jump through the film.
+- Enable **Presentation mode** for a focused demonstration view.
+- Test two fictional incidents:
+  - **Sorting error** blocks the route until the scenario is resolved.
+  - **Cold-chain failure · 9 °C** stops marine transport at the transport checkpoint.
 
-The raw marine bin remains visible while leaves are extracted. During cleaning, this bin tips towards the cleaning belt. A matching labelled bin receives the cleaned marine residues. In the next scene, the cleaned marine bin remains visible and tips its contents towards the grinder feed. The wider grinding camera deliberately retains this bin in the picture.
+Film time is accelerated presentation time, not actual processing time. Reloading the page resets the batch and event log.
 
-The leaf solids stay in the leaf-processing route. Only the candidate leaf extract crosses to the marine cleaning manifold. The scene therefore distinguishes an internal cleaning input from the marine material that continues to grinding and subsequent processing.
+## The two tracked streams
 
-The FE, CR, CV and PS batch codes are retained for continuity with earlier versions and the project materials. Their names and meanings are shown in English.
+The demonstration keeps the input routes distinct:
 
+| Stream | Identifier | Route |
+| --- | --- | --- |
+| Municipal leaves | **FE** | Collection, transport, extraction, filtration, and candidate cleaning liquid |
+| Marine residues | **CR / CV / PS** | Collection, sorting, refrigerated transport, reception, cleaning, grinding, and material-specific processing |
 
-| Start | End | Sequence |
-|---|---|---|
-| 00:00 | 00:10 | Municipal leaf collection beneath the trees |
-| 00:10 | 00:18 | Municipal transport of leaves |
-| 00:18 | 00:28 | Separate marine-residue collection and sorting |
-| 00:28 | 00:36 | Loading the solar-assisted refrigerated unit |
-| 00:36 | 00:46 | Marine-residue transport to the laboratory |
-| 00:46 | 00:56 | Arrival and reception of both streams |
-| 00:56 | 01:12 | Leaf extraction and filtration, marine bin waiting in view |
-| 01:12 | 01:26 | Initial marine cleaning, visible input and cleaned-batch bins |
-| 01:26 | 01:40 | Cleaned marine bin feeding the conveyor and grinder |
-| 01:40 | 02:00 | Material-specific processing |
-| 02:00 | 02:12 | Separation and characterisation |
-| 02:12 | 02:27 | Formulation, packaging and intended-product showcase |
-| 02:27 | 02:37 | Fictional product analyses and trials |
-| 02:37 | 02:54 | Intended products returning to orchard trees |
-| 02:54 | 03:00 | The complete AgriLoop value cycle |
+Leaf solids remain in the FE route. Only the candidate leaf extract reaches the marine cleaning line. The selected marine bin remains identified through cleaning, transfer to the grinder, and later processing.
 
-The first six seconds of the product sequence show the mixer, filling line and bottles in operation. The camera then switches to the three product outputs.
+## Fifteen sequences
 
-## Intended products
+| Time | Sequence |
+| --- | --- |
+| 00:00–00:10 | Municipal leaf collection |
+| 00:10–00:18 | Municipal transport of leaves |
+| 00:18–00:28 | Marine-residue collection and sorting |
+| 00:28–00:36 | Loading the solar-assisted mobile unit |
+| 00:36–00:46 | Marine-residue transport to the laboratory |
+| 00:46–00:56 | Arrival and reception of both streams |
+| 00:56–01:12 | Extraction of the candidate cleaning liquid |
+| 01:12–01:26 | Initial cleaning of marine residues |
+| 01:26–01:40 | Preparation and grinding |
+| 01:40–02:00 | Processing adapted to each material |
+| 02:00–02:12 | Separation and characterisation |
+| 02:12–02:27 | Formulation and product showcase |
+| 02:27–02:37 | Product analyses and trials |
+| 02:37–02:54 | Returning the products to trees |
+| 02:54–03:00 | The complete AgriLoop cycle |
 
-| Origin | Output | Intended use |
-|---|---|---|
-| Fish residues | Candidate liquid product, PS bottle | Tree and crop nutrition |
-| Fish residues | Candidate solid product, PS bag | Soil amendment or nutrient formulation after characterisation |
-| Shrimp and crab residues | Candidate liquid biopesticide, CR/CV bottle | Tree protection, through a specific R&D route |
-| Selected municipal leaves | Internal candidate cleaning extract, FE stream | Initial marine-residue cleaning in the demonstration scenario |
+The five chapters are **Trees & leaves**, **Marine residues**, **Laboratory**, **Back to trees**, and **AgriLoop**.
 
-The three agricultural products are showcased as intended outputs. No yield, concentration, industrial extraction rate or dose is calculated. Solar panels are visible above the stationary unit and the transporting vehicles; they illustrate energy assistance, not proven refrigeration autonomy.
+## Intended outputs
 
-## Scientific scope
+The page presents three candidate agricultural products:
 
-The supplied PDF describes mobile collection, refrigeration, laboratory valorisation, intended agricultural inputs, potential partners and a preliminary budget. Leaf-based cleaning and the highlighted liquid-biopesticide route are proposed presentation extensions, not experimentally validated results from that document.
+1. **Fish residues → candidate liquid product** for tree and crop nutrition.
+2. **Fish residues → candidate solid product** for characterisation as a soil amendment or nutrient formulation.
+3. **Shrimp and crab residues → candidate liquid biopesticide** through a separate research route for tree protection.
 
-Unspecified municipal leaves are not a validated cleaning agent. Species selection, leaf quality, safety, compatibility and cleaning efficacy require testing. Fish and crustacean materials need different processing routes. Research on chitin/chitosan does not validate an arbitrary shell-derived liquid as an effective pesticide. The interface therefore retains candidate and R&D wording.
+The FE leaf extract is an internal candidate cleaning liquid in this scenario, not one of the three agricultural outputs.
 
-The four passing analysis results are fictional demonstration events. Orchard nutrients and shields illustrate intended nutrition and protection, not measured biological effects. The 180 seconds describe a presentation, not actual processing time. The original 55,138 TND budget is reproduced without updating its prices or fully costing the new functions.
+## Scientific and project scope
 
-## Controls and data
+This is an illustrative demonstration. It does not report measured yields, concentrations, industrial extraction rates, doses, sensor data, or validated agricultural effects.
 
-Changing material, mass or incident scenario resets the fictional batch. A sorting incident blocks the start of the route. The cold-chain incident stops marine transport at 00:36. Resolving an incident is a fictional assessment event; playback can then resume.
+- Unspecified municipal leaves are not a validated cleaning agent.
+- Leaf species, quality, compatibility, safety, and cleaning efficacy require testing.
+- Fish and crustacean residues require different processing routes; the page does not define a universal recipe.
+- The four passing checks shown in the film are fictional demonstration events.
+- Nutrition and crop-protection effects are intended uses that require specialist validation.
+- Solar panels illustrate proposed energy assistance, not proven refrigeration autonomy.
+- Potential partners and the source-document budget are presented as project context; no partnership or updated cost is confirmed.
 
-Data stays in browser memory. Reloading resets the batch. The JSON export contains English descriptions, marine-batch identification, the FE leaf stream, intended products, sequence timings and events. Seeking reconstructs the chosen demonstration state and records that action in the log.
+The project tab links to the supplied [`AOTN_Phase__2_1.pdf`](./AOTN_Phase__2_1.pdf), an FAO fish-by-product resource, and scientific context on plant saponins and chitosan. Those sources provide context and do not validate an AgriLoop formulation.
 
-## Code structure
+## Data and accessibility
 
-Everything is contained in one HTML file: CSS, inline SVG and commented JavaScript.
+All state stays in browser memory. The traceability tab can export a JSON record containing:
 
-- `STAGES`: English sequence descriptions, durations and scene identifiers.
-- `CHAPTERS`: the five English chapter buttons.
-- `MATERIALS`: material names, colours and retained batch codes.
-- `cleaningScene()`: separate leaf and marine lanes, extract flow, cleaning manifold and visible input/output bins.
-- `labScene()`: cleaned marine bin, grinder, reactor, separator and formulation line.
-- `LAB_CAMERAS`: station views, including the wider bin-to-grinder framing.
-- `animate()`: time-synchronised equipment and material movements.
-- `advance()`: elapsed-time progression with sequence-boundary processing.
-- `seek()`: reconstruction of a selected point in the film.
-- `exportLot()`: download of the fictional batch record.
+- The fictional lot and selected marine material
+- Tracked marine mass and current position
+- The fifteen-sequence timeline
+- The FE leaf route and intended products
+- Incident state and event history
 
-## Verification
+The interface uses English labels, semantic tabs, form labels, keyboard-focus styles, SVG titles/descriptions, status notifications, and a reduced-motion media query.
 
-Verified: JavaScript syntax; 180-second duration; all fifteen sequences; stopping at the end; pause; 2× playback; incident handling; extraction-before-cleaning-before-grinding order; solar panels; formulation/product-showcase transition; marine-bin visibility across the three laboratory steps; all three marine material options; unique HTML identifiers; English static text, accessibility labels and SVG captions. The SVG illustrations were rendered and inspected locally. A complete interactive browser check was unavailable for this update.
+## Project structure
 
-## Sources
+The project intentionally contains only:
 
-- `AOTN_Phase__2_1.pdf`, supplied by the user: initial concept, potential partners, intended equipment and budget.
-- Fink & Filip, *Surface-active natural saponins. Properties, safety, and efficacy*, DOI [10.1080/09603123.2022.2043252](https://doi.org/10.1080/09603123.2022.2043252): scientific context, not validation of the proposed municipal leaves.
-- Stasińska-Jakubas & Hawrylak-Nowak, *Protective, Biostimulating, and Eliciting Effects of Chitosan and Its Derivatives on Crop Plants*, [Molecules 27(9), 2801](https://www.mdpi.com/1420-3049/27/9/2801): research context, not validation of an AgriLoop formulation.
+```text
+AgriLoop/
+├── index.html
+├── README.md
+└── AOTN_Phase__2_1.pdf
+```
+
+Important implementation data and functions inside [`index.html`](./index.html) include:
+
+- `MATERIALS` — CR, CV, and PS material definitions.
+- `STAGES` — sequence names, timings, locations, equipment, and scene descriptions.
+- `CHAPTERS` — the five navigation chapters.
+- `cleaningScene()` — the separate FE and marine laboratory streams.
+- `labScene()` — cleaning, grinding, processing, separation, and formulation equipment.
+- `LAB_CAMERAS` — laboratory station framing.
+- `animate()` and `advance()` — time-synchronised scene animation and playback.
+- `seek()` — state reconstruction when exploring the timeline.
+- `exportLot()` — JSON batch-record export.
+
+## Credits
+
+AgriLoop · NooTerra / IEEE ENIS Student Branch
+**From trees, back to trees.**
