@@ -45,7 +45,6 @@ The demonstration keeps the input routes distinct:
 
 Leaf solids remain in the FE route. Only the candidate leaf extract reaches the marine cleaning line. The selected marine bin remains identified through cleaning, transfer to the grinder, and later processing.
 
-## Fifteen sequences
 
 | Time | Sequence |
 | --- | --- |
