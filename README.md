@@ -27,7 +27,6 @@ The leaf solids stay in the leaf-processing route. Only the candidate leaf extra
 
 The FE, CR, CV and PS batch codes are retained for continuity with earlier versions and the project materials. Their names and meanings are shown in English.
 
-## The 180-second sequence
 
 | Start | End | Sequence |
 |---|---|---|
