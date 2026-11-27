@@ -45,27 +45,6 @@ The demonstration keeps the input routes distinct:
 
 Leaf solids remain in the FE route. Only the candidate leaf extract reaches the marine cleaning line. The selected marine bin remains identified through cleaning, transfer to the grinder, and later processing.
 
-
-| Time | Sequence |
-| --- | --- |
-| 00:00–00:10 | Municipal leaf collection |
-| 00:10–00:18 | Municipal transport of leaves |
-| 00:18–00:28 | Marine-residue collection and sorting |
-| 00:28–00:36 | Loading the solar-assisted mobile unit |
-| 00:36–00:46 | Marine-residue transport to the laboratory |
-| 00:46–00:56 | Arrival and reception of both streams |
-| 00:56–01:12 | Extraction of the candidate cleaning liquid |
-| 01:12–01:26 | Initial cleaning of marine residues |
-| 01:26–01:40 | Preparation and grinding |
-| 01:40–02:00 | Processing adapted to each material |
-| 02:00–02:12 | Separation and characterisation |
-| 02:12–02:27 | Formulation and product showcase |
-| 02:27–02:37 | Product analyses and trials |
-| 02:37–02:54 | Returning the products to trees |
-| 02:54–03:00 | The complete AgriLoop cycle |
-
-The five chapters are **Trees & leaves**, **Marine residues**, **Laboratory**, **Back to trees**, and **AgriLoop**.
-
 ## Intended outputs
 
 The page presents three candidate agricultural products:
